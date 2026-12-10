@@ -92,6 +92,13 @@ local spec = {
             require("sean.plugins.powershell")
         end,
     },
+    {
+        "Mathijs-Bakker/godotdev.nvim",
+        dependencies = { "mfussenegger/nvim-dap", "rcarriga/nvim-dap-ui" },
+        config = function()
+            require("sean.plugins.godotdev")
+        end,
+    },
 
     -- Syntax
     { "egberts/vim-syntax-nftables" },

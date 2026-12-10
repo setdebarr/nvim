@@ -10,7 +10,7 @@ local config = {
         svelte = { "prettier" },
         css = { "prettier" },
         html = { "prettier" },
-        json = { "prettier" },
+        json = { "jq" },
         jsonc = { "prettier" },
         yaml = { "prettier" },
         markdown = { "prettier" },
@@ -32,6 +32,8 @@ local config = {
         vhdl = { "vsg" },
 
         zig = { "zigfmt" },
+
+        gdscript = { "gdscript-formatter" },
     },
     formatters = {
         ["clang-format"] = {
